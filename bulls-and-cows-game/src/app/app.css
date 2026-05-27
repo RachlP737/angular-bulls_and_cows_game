@@ -1,0 +1,107 @@
+.game-container {
+  max-width: 900px; 
+  margin: 30px auto;
+  padding: 20px;
+  font-family: 'Assistant', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  direction: rtl;
+}
+
+.game-header {
+  text-align: center;
+  margin-bottom: 35px;
+  background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+  background: linear-gradient(135deg, #ffbe53 0%, #ffeed0 100%);
+  color: #b53812;
+  padding: 30px 25px;
+  border-radius: 20px; 
+  box-shadow: 0 8px 0 #f6a61d; 
+  border: 3px solid #ffffff;
+}
+
+.game-header h1 {
+  margin: 0 0 8px 0;
+  font-size: 38px;
+  font-weight: 900;
+  color: #fa6400; 
+  text-shadow: 2px 2px 0px #fe4800;
+  letter-spacing: -0.5px;
+}
+
+.game-header p {
+  margin: 0;
+  font-size: 17px;
+  color: #6d4c41;
+  font-weight: 700;
+}
+
+.game-layout {
+  display: flex;
+  flex-direction: row-reverse; 
+  gap: 30px;                  
+  align-items: flex-start;     
+  margin-top: 25px;
+}
+
+/* הטור הימני - היסטוריית הניחושים */
+.right-panel {
+  flex: 1.2;                   
+  min-width: 280px;
+}
+
+/* הטור השמאלי - הזנת ניחוש וסטטוס */
+.left-panel {
+  flex: 1;                     
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;      
+  gap: 25px;                   
+}
+
+app-guess-form, 
+app-game-status, 
+app-results-list {
+  display: block;              
+  background: #ffffff;
+  border-radius: 20px;      
+  padding: 25px;
+  box-shadow: 0 8px 0 #e6ecf0; 
+  border: 3px solid #eef2f6;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+app-guess-form {
+  border-color: #6fd9e7;
+  box-shadow: 0 8px 0 #00acc1;
+}
+
+app-game-status {
+  border-color: #81c784; 
+  box-shadow: 0 8px 0 #43a047;
+}
+
+app-results-list {
+  border-color: #f46c92; 
+  box-shadow: 0 8px 0 #fe107f;
+}
+
+app-guess-form:hover, 
+app-game-status:hover, 
+app-results-list:hover {
+  transform: translateY(-4px);
+}
+
+/* התאמה למסכים קטנים */
+@media (max-width: 768px) {
+  .game-layout {
+    flex-direction: column;    
+  }
+  
+  .game-container {
+    margin: 10px;
+    padding: 10px;
+  }
+  
+  .game-header h1 {
+    font-size: 30px;
+  }
+}

@@ -1,0 +1,28 @@
+<div class="results-box">
+  <h3>היסטוריית הניחושים שלך:</h3>
+  
+  @if (history.length === 0) {
+    <p class="no-guesses">עדיין לא ניחשת אף מספר. בהצלחה!</p>
+  } @else {
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>הניחוש</th>
+          <th>בול (פגיעה מדויקת)</th>
+          <th>פגיעה (ספרה נכונה במקום אחר)</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (item of history; track $index) {
+          <tr>
+            <td>{{ $index + 1 }}</td>
+            <td class="user-guess">{{ item.guess }}</td>
+            <td class="bull-count">{{ item.bulls }}</td>
+            <td class="cow-count">{{ item.cows }}</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  }
+</div>

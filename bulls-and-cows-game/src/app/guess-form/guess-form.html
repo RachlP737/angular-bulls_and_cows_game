@@ -1,0 +1,13 @@
+<div class="guess-box">
+  <h3>הכניסי את הניחוש שלך</h3>
+  <h4>(4 ספרות שונות)</h4>
+  
+  <input 
+    type="text" 
+    maxLength="4" 
+    [(ngModel)]="userGuess" 
+    placeholder="לדוגמה:1234"
+    [disabled]="isGameOver"
+  />
+  <button (click)="submitGuess()" [disabled]="isGameOver">נחש!</button>
+</div>

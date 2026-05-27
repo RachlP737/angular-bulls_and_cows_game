@@ -1,0 +1,35 @@
+<div class="game-container">
+  
+  <header class="game-header">
+    <h1> - משחק בול פגיעה - </h1>
+    <p>המחשב הגריל מספר סודי בן 4 ספרות שונות. הצליחי לנחש אותו!</p>
+  </header>
+
+  <div class="game-layout">
+    
+    <div class="left-panel">
+      
+      <app-guess-form 
+        [isGameOver]="isGameOver" 
+        (guessSubmitted)="handleNewGuess($event)">
+      </app-guess-form>
+
+      <app-game-status 
+        [isGameOver]="isGameOver" 
+        [totalGuesses]="history.length"
+        (restartGame)="startNewGame()">
+      </app-game-status>
+      
+    </div>
+
+    <div class="right-panel">
+      
+      <app-results-list 
+        [history]="history">
+      </app-results-list>
+      
+    </div>
+
+  </div>
+
+</div>

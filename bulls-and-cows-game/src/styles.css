@@ -1,0 +1,9 @@
+body {
+  background: linear-gradient(180deg, #e0f2fe 0%, #c7f1d4 100%); /* מעבר מתכלת שמיים לירוק דשא בהיר */
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-attachment: fixed; 
+  text-align: center;
+
+}

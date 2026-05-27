@@ -1,0 +1,15 @@
+<div class="status-box">
+  @if (isGameOver) {
+    <div class="victory-message">
+      <h2> כל הכבוד פגעת בול! </h2>
+      <p>פיצחת את הקוד הסודי בתוך <strong>{{ totalGuesses }}</strong> ניסיונות.</p>
+    </div>
+  } @else {
+    <div class="info-message">
+      <p>מספר ניסיונות עד כה: <strong>{{ totalGuesses }}</strong></p>
+      <p>המשיכי לנחש עד שתגיעי ל-4 בולים!</p>
+    </div>
+  }
+  
+  <button class="restart-btn" (click)="startNewGame()">משחק חדש</button>
+</div>
